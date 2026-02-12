@@ -1,5 +1,6 @@
 from rest_framework import serializers, generics, permissions, status
 from rest_framework.response import Response
+from rest_framework_simplejwt.authentication import JWTAuthentication
 from django.db.models import Prefetch
 from .models import Election
 
@@ -35,14 +36,23 @@ class ElectionSerializer(serializers.ModelSerializer):
         return False
 
 
-class ElectionListView(generics.ListAPIView):
-    # Order active elections (avoid unordered pagination warnings) and
-    # prefetch candidates while reducing queries by selecting candidate position
-    queryset = Election.objects.filter(is_active=True).order_by('-start_time').prefetch_related(
-        Prefetch('candidates', queryset=Candidate.objects.select_related('position').filter(is_active=True))
-    )
+class ElectionListView(generics.ListCreateAPIView):
+    authentication_classes = (JWTAuthentication,)
     serializer_class = ElectionSerializer
-    permission_classes = (permissions.IsAuthenticated,)
+
+    def get_queryset(self):
+        if self.request.user.is_staff:
+            return Election.objects.all().order_by('-start_time').prefetch_related(
+                Prefetch('candidates', queryset=Candidate.objects.select_related('position').all())
+            )
+        return Election.objects.filter(is_active=True).order_by('-start_time').prefetch_related(
+            Prefetch('candidates', queryset=Candidate.objects.select_related('position').filter(is_active=True))
+        )
+
+    def get_permissions(self):
+        if self.request.method == 'POST':
+            return [permissions.IsAdminUser()]
+        return [permissions.IsAuthenticated()]
 
     def list(self, request, *args, **kwargs):
         try:
@@ -50,12 +60,17 @@ class ElectionListView(generics.ListAPIView):
         except Exception:
             import traceback
             tb = traceback.format_exc()
-            # Print to server console for easy capture
             print("Exception in ElectionListView:\n", tb)
             return Response({"detail": "Internal server error in ElectionListView", "trace": tb}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
 
 
-class ElectionDetailView(generics.RetrieveAPIView):
+class ElectionDetailView(generics.RetrieveUpdateDestroyAPIView):
+    authentication_classes = (JWTAuthentication,)
     queryset = Election.objects.all()
     serializer_class = ElectionSerializer
-    permission_classes = (permissions.IsAuthenticated,)
+
+    def get_permissions(self):
+        if self.request.method in ['PUT', 'PATCH', 'DELETE']:
+            return [permissions.IsAdminUser()]
+        return [permissions.IsAuthenticated()]
+

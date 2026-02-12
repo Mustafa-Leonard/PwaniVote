@@ -11,6 +11,7 @@ api.interceptors.request.use((config) => {
   const token = localStorage.getItem('token');
 
   // List of endpoints that DO NOT need the Authorization header
+  // Using endswith or specific matching is safer
   const publicEndpoints = [
     'accounts/login/',
     'accounts/register/',
@@ -21,15 +22,16 @@ api.interceptors.request.use((config) => {
     'accounts/contact-support/'
   ];
 
-  // Check if the current request URL is one of the public endpoints
-  const isPublicEndpoint = publicEndpoints.some(endpoint =>
-    config.url && config.url.includes(endpoint)
-  );
+  const isPublicEndpoint = publicEndpoints.some(endpoint => {
+    if (!config.url) return false;
+    return config.url === endpoint || config.url.endsWith(endpoint) || config.url.includes(`/${endpoint}`);
+  });
 
-  if (token && !isPublicEndpoint) {
+  if (token && token !== 'null' && token !== 'undefined' && !isPublicEndpoint) {
+    console.log(`[API] Attaching token to ${config.url}`);
     config.headers.Authorization = `Bearer ${token}`;
   } else {
-    // Ensure no header is sent for public endpoints even if leftovers exist in axios defaults
+    console.log(`[API] No token attached for ${config.url} (Public: ${isPublicEndpoint})`);
     delete config.headers.Authorization;
   }
 

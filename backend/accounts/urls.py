@@ -9,9 +9,10 @@ from .views import (
     RegisterView, LoginView, ProfileView, AdminVoterListView, 
     VoterStatusToggleView, CSVImportVotersView,
     SendOTPView, VerifyOTPView, LogLoginView,
-    SupportTicketView, PasswordResetRequestView, BiometricLoginView, BiometricRegistrationView
-    , HelpView, RequestIEBCVerificationView, AdminVerifyVoterView
+    SupportTicketView, PasswordResetRequestView, BiometricLoginView, BiometricRegistrationView,
+    HelpView, RequestIEBCVerificationView, AdminVerifyVoterView, AdminVoterDetailView
 )
+
 
 urlpatterns = [
     # JWT Authentication Endpoints
@@ -38,6 +39,7 @@ urlpatterns = [
     
     # Admin tools
     path('admin/voters/', AdminVoterListView.as_view(), name='admin-voters'),
+    path('admin/voters/<int:pk>/', AdminVoterDetailView.as_view(), name='admin-voter-detail'),
     path('admin/voters/<int:pk>/toggle/', VoterStatusToggleView.as_view(), name='admin-voter-toggle'),
     path('admin/voters/import/', CSVImportVotersView.as_view(), name='admin-voter-import'),
     # IEBC Verification

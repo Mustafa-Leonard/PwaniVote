@@ -4308,3 +4308,587 @@ WARNING 2026-02-10 21:06:45,708 log 7160 10436 Unauthorized: /api/accounts/profi
 WARNING 2026-02-10 21:06:45,710 basehttp 7160 10436 "GET /api/accounts/profile/ HTTP/1.1" 401 183
 WARNING 2026-02-10 21:06:56,552 log 7160 15520 Unauthorized: /api/accounts/profile/
 WARNING 2026-02-10 21:06:56,555 basehttp 7160 15520 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 14:44:37,335 log 15288 12596 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 14:44:37,336 log 15288 14464 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 14:44:37,353 basehttp 15288 12596 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 14:44:37,353 basehttp 15288 14464 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 14:46:31,717 log 15288 10224 Not Found: /api/elections/4/stats/
+WARNING 2026-02-12 14:46:31,720 basehttp 15288 10224 "GET /api/elections/4/stats/ HTTP/1.1" 404 5198
+WARNING 2026-02-12 14:46:31,742 log 15288 10224 Not Found: /api/elections/4/stats/
+WARNING 2026-02-12 14:46:31,750 basehttp 15288 10224 "GET /api/elections/4/stats/ HTTP/1.1" 404 5198
+WARNING 2026-02-12 14:49:15,106 log 15288 8712 Not Found: /api/results/1/
+WARNING 2026-02-12 14:49:15,106 basehttp 15288 8712 "GET /api/results/1/ HTTP/1.1" 404 42
+WARNING 2026-02-12 14:49:15,161 log 15288 8712 Not Found: /api/results/1/
+WARNING 2026-02-12 14:49:15,162 basehttp 15288 8712 "GET /api/results/1/ HTTP/1.1" 404 42
+WARNING 2026-02-12 15:35:48,705 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:48,706 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:48,710 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:48,772 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:48,777 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:48,777 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:48,786 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:48,787 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:55,211 log 15288 13180 Unauthorized: /api/audit/
+WARNING 2026-02-12 15:35:55,214 basehttp 15288 13180 "GET /api/audit/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:55,218 log 15288 13180 Unauthorized: /api/audit/
+WARNING 2026-02-12 15:35:55,219 basehttp 15288 13180 "GET /api/audit/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:56,588 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:56,590 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:56,593 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:56,595 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:56,603 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:56,607 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:35:56,623 log 15288 13180 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:35:56,626 basehttp 15288 13180 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:03,176 log 15288 13180 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:03,178 basehttp 15288 13180 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:03,183 log 15288 13180 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:03,184 basehttp 15288 13180 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:05,764 log 15288 13180 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:05,769 log 15288 20188 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:05,769 basehttp 15288 13180 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:05,771 basehttp 15288 20188 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:05,781 log 15288 19700 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:05,783 log 15288 13180 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:05,785 log 15288 20188 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:05,787 basehttp 15288 19700 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:05,788 basehttp 15288 13180 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:05,789 basehttp 15288 20188 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:05,793 log 15288 13180 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:05,797 basehttp 15288 13180 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:13,547 log 15288 13180 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:13,549 log 15288 20188 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:13,554 log 15288 19700 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:13,554 basehttp 15288 13180 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:13,554 basehttp 15288 20188 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:13,559 basehttp 15288 19700 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:13,567 log 15288 13180 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:13,571 log 15288 20188 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:13,574 log 15288 19700 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:13,575 basehttp 15288 13180 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:13,577 basehttp 15288 20188 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:13,578 basehttp 15288 19700 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:15,760 log 15288 19700 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:15,763 basehttp 15288 19700 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:15,769 log 15288 19700 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:15,770 basehttp 15288 19700 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:18,402 log 15288 19700 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:18,404 log 15288 20188 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:18,406 log 15288 13180 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:18,407 basehttp 15288 19700 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:18,409 basehttp 15288 20188 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:18,414 basehttp 15288 13180 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:18,419 log 15288 19700 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:18,421 log 15288 20188 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:18,425 log 15288 13180 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:18,426 basehttp 15288 19700 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:18,429 basehttp 15288 20188 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:18,430 basehttp 15288 13180 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:20,364 log 15288 13180 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:20,366 log 15288 20188 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:20,367 basehttp 15288 13180 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:20,367 basehttp 15288 20188 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:20,371 log 15288 20188 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:20,375 basehttp 15288 20188 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:20,375 log 15288 13180 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:20,381 basehttp 15288 13180 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:35,840 log 15288 13180 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:35,842 log 15288 19700 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:35,845 log 15288 20188 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:35,845 basehttp 15288 13180 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:35,846 basehttp 15288 19700 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:35,848 basehttp 15288 20188 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:35,861 log 15288 13180 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:35,863 log 15288 19700 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:35,866 log 15288 20188 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:35,867 basehttp 15288 13180 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:35,867 basehttp 15288 19700 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:35,869 basehttp 15288 20188 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:38,665 log 15288 20188 Unauthorized: /api/audit/
+WARNING 2026-02-12 15:36:38,667 basehttp 15288 20188 "GET /api/audit/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:38,673 log 15288 20188 Unauthorized: /api/audit/
+WARNING 2026-02-12 15:36:38,674 basehttp 15288 20188 "GET /api/audit/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:41,727 log 15288 20188 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:41,730 log 15288 13180 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:41,733 log 15288 19700 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:41,733 basehttp 15288 20188 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:41,733 basehttp 15288 13180 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:41,740 basehttp 15288 19700 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:41,747 log 15288 20188 Unauthorized: /api/candidates/
+WARNING 2026-02-12 15:36:41,749 log 15288 13180 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 15:36:41,752 log 15288 19700 Unauthorized: /api/elections/
+WARNING 2026-02-12 15:36:41,752 basehttp 15288 20188 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:41,754 basehttp 15288 13180 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:41,758 basehttp 15288 19700 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:43,461 log 15288 19700 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 15:36:43,462 basehttp 15288 19700 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:43,467 log 15288 19700 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 15:36:43,468 basehttp 15288 19700 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:43,476 log 15288 19700 Unauthorized: /api/results/1/
+WARNING 2026-02-12 15:36:43,477 basehttp 15288 19700 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:43,481 log 15288 19700 Unauthorized: /api/results/1/
+WARNING 2026-02-12 15:36:43,482 basehttp 15288 19700 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:51,484 log 15288 19700 Unauthorized: /api/results/1/
+WARNING 2026-02-12 15:36:51,486 basehttp 15288 19700 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:52,496 log 15288 19700 Unauthorized: /api/results/1/
+WARNING 2026-02-12 15:36:52,496 basehttp 15288 19700 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:53,274 log 15288 19700 Unauthorized: /api/results/1/
+WARNING 2026-02-12 15:36:53,274 basehttp 15288 19700 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:55,489 log 15288 19700 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:36:55,491 basehttp 15288 19700 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:55,494 log 15288 19700 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:36:55,495 basehttp 15288 19700 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:55,499 log 15288 19700 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:36:55,500 basehttp 15288 19700 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:36:55,505 log 15288 19700 Unauthorized: /api/messaging/
+WARNING 2026-02-12 15:36:55,507 basehttp 15288 19700 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:37:19,460 log 15288 19700 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 15:37:19,467 basehttp 15288 19700 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:37:19,476 log 15288 19700 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 15:37:19,521 basehttp 15288 19700 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:56:02,012 log 15288 12324 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 15:56:02,031 basehttp 15288 12324 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 15:56:02,040 log 15288 12324 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 15:56:02,047 basehttp 15288 12324 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:05:26,766 log 15288 4036 Not Found: /api/accounts/voters/2/toggle/
+WARNING 2026-02-12 16:05:26,766 basehttp 15288 4036 "POST /api/accounts/voters/2/toggle/ HTTP/1.1" 404 10337
+WARNING 2026-02-12 16:05:28,087 log 15288 4036 Not Found: /api/accounts/voters/2/toggle/
+WARNING 2026-02-12 16:05:28,088 basehttp 15288 4036 "POST /api/accounts/voters/2/toggle/ HTTP/1.1" 404 10337
+WARNING 2026-02-12 16:05:29,073 log 15288 4036 Not Found: /api/accounts/voters/2/toggle/
+WARNING 2026-02-12 16:05:29,073 basehttp 15288 4036 "POST /api/accounts/voters/2/toggle/ HTTP/1.1" 404 10337
+WARNING 2026-02-12 16:05:30,842 log 15288 4036 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:05:30,843 basehttp 15288 4036 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10337
+WARNING 2026-02-12 16:05:31,604 log 15288 4036 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:05:31,605 basehttp 15288 4036 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10337
+WARNING 2026-02-12 16:11:46,465 log 15288 9236 Not Found: /api/results/1/
+WARNING 2026-02-12 16:11:46,466 basehttp 15288 9236 "GET /api/results/1/ HTTP/1.1" 404 42
+WARNING 2026-02-12 16:11:46,478 log 15288 9236 Not Found: /api/results/1/
+WARNING 2026-02-12 16:11:46,480 basehttp 15288 9236 "GET /api/results/1/ HTTP/1.1" 404 42
+WARNING 2026-02-12 16:11:57,521 log 15288 13576 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 16:11:57,524 basehttp 15288 13576 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:11:57,530 log 15288 13576 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 16:11:57,532 log 15288 9236 Unauthorized: /api/results/1/
+WARNING 2026-02-12 16:11:57,532 basehttp 15288 13576 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:11:57,538 basehttp 15288 9236 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:11:57,544 log 15288 9236 Unauthorized: /api/results/1/
+WARNING 2026-02-12 16:11:57,544 basehttp 15288 9236 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:05,903 log 15288 9236 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:12:05,906 log 15288 13576 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:12:05,908 log 15288 19652 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:12:05,910 basehttp 15288 9236 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:05,914 basehttp 15288 13576 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:05,916 basehttp 15288 19652 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:05,922 log 15288 9236 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:12:05,926 log 15288 13576 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:12:05,929 log 15288 19652 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:12:05,931 basehttp 15288 9236 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:05,935 basehttp 15288 13576 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:05,936 basehttp 15288 19652 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:09,570 log 15288 19652 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 16:12:09,573 basehttp 15288 19652 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:09,579 log 15288 19652 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 16:12:09,582 log 15288 13576 Unauthorized: /api/results/1/
+WARNING 2026-02-12 16:12:09,584 basehttp 15288 19652 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:09,586 basehttp 15288 13576 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:09,595 log 15288 13576 Unauthorized: /api/results/1/
+WARNING 2026-02-12 16:12:09,597 basehttp 15288 13576 "GET /api/results/1/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:19,502 log 15288 13576 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:12:19,504 log 15288 19652 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:12:19,506 log 15288 9236 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:12:19,507 basehttp 15288 13576 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:19,510 basehttp 15288 19652 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:19,511 basehttp 15288 9236 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:19,520 log 15288 13576 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:12:19,523 log 15288 19652 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:12:19,527 log 15288 9236 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:12:19,528 basehttp 15288 13576 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:19,534 basehttp 15288 19652 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:19,536 basehttp 15288 9236 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:21,740 log 15288 9236 Unauthorized: /api/audit/
+WARNING 2026-02-12 16:12:21,742 basehttp 15288 9236 "GET /api/audit/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:21,748 log 15288 9236 Unauthorized: /api/audit/
+WARNING 2026-02-12 16:12:21,748 basehttp 15288 9236 "GET /api/audit/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:23,544 log 15288 9236 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:12:23,548 log 15288 19652 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:12:23,551 log 15288 13576 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:12:23,551 basehttp 15288 9236 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:23,551 basehttp 15288 19652 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:23,556 basehttp 15288 13576 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:23,564 log 15288 19652 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:12:23,574 basehttp 15288 19652 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:23,571 log 15288 13576 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:12:23,567 log 15288 9236 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:12:23,581 basehttp 15288 13576 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:12:23,584 basehttp 15288 9236 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:30,503 log 11676 11232 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:16:30,504 basehttp 11676 11232 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:30,509 log 11676 11232 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:16:30,512 basehttp 11676 11232 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:36,743 log 11676 11232 Unauthorized: /api/messaging/
+WARNING 2026-02-12 16:16:36,774 basehttp 11676 11232 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:36,799 log 11676 11232 Unauthorized: /api/messaging/
+WARNING 2026-02-12 16:16:36,824 basehttp 11676 11232 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:36,847 log 11676 11232 Unauthorized: /api/messaging/
+WARNING 2026-02-12 16:16:36,876 basehttp 11676 11232 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:36,894 log 11676 11232 Unauthorized: /api/messaging/
+WARNING 2026-02-12 16:16:36,943 basehttp 11676 11232 "GET /api/messaging/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:39,257 log 11676 11232 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:16:39,258 basehttp 11676 11232 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:39,264 log 11676 11232 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:16:39,272 basehttp 11676 11232 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:41,202 log 11676 11232 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:16:41,205 log 11676 19488 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:16:41,209 log 11676 6360 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:16:41,209 basehttp 11676 19488 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:41,210 basehttp 11676 11232 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:41,222 log 11676 19488 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:16:41,222 basehttp 11676 6360 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:41,226 log 11676 11232 Unauthorized: /api/elections/
+WARNING 2026-02-12 16:16:41,227 basehttp 11676 19488 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:41,234 log 11676 6360 Unauthorized: /api/candidates/
+WARNING 2026-02-12 16:16:41,234 basehttp 11676 11232 "GET /api/elections/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:16:41,237 basehttp 11676 6360 "GET /api/candidates/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:47:21,706 log 7208 17124 Not Found: /api/accounts/voters/2/toggle/
+WARNING 2026-02-12 16:47:21,723 basehttp 7208 17124 "POST /api/accounts/voters/2/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:23,242 log 7208 17124 Not Found: /api/accounts/voters/2/toggle/
+WARNING 2026-02-12 16:47:23,242 basehttp 7208 17124 "POST /api/accounts/voters/2/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:23,274 log 7208 17124 Not Found: /api/accounts/voters/2/toggle/
+WARNING 2026-02-12 16:47:23,274 basehttp 7208 17124 "POST /api/accounts/voters/2/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:24,466 log 7208 17124 Not Found: /api/accounts/voters/2/toggle/
+WARNING 2026-02-12 16:47:24,468 basehttp 7208 17124 "POST /api/accounts/voters/2/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:27,881 log 7208 17124 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:47:27,882 basehttp 7208 17124 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:28,488 log 7208 17124 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:47:28,488 basehttp 7208 17124 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:29,488 log 7208 17124 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:47:29,489 basehttp 7208 17124 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:30,558 log 7208 17124 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:47:30,558 basehttp 7208 17124 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:32,266 log 7208 17124 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:47:32,267 basehttp 7208 17124 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:47:32,290 log 7208 17124 Not Found: /api/accounts/voters/1/toggle/
+WARNING 2026-02-12 16:47:32,290 basehttp 7208 17124 "POST /api/accounts/voters/1/toggle/ HTTP/1.1" 404 10638
+WARNING 2026-02-12 16:49:46,242 log 7208 13268 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 16:49:46,243 basehttp 7208 13268 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:52:47,092 log 18936 18832 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 16:52:47,093 basehttp 18936 18832 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 16:52:47,097 log 18936 18832 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 16:52:47,098 basehttp 18936 18832 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 17:00:06,542 log 18936 14768 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:00:06,542 basehttp 18936 14768 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:07,010 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:07,011 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:07,813 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:07,815 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:08,106 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:08,106 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:08,410 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:08,411 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:09,564 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:09,565 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:09,990 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:09,991 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:10,452 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:10,452 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:10,729 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/toggle/
+WARNING 2026-02-12 17:00:10,730 basehttp 18936 14768 "POST /api/accounts/admin/voters/1/toggle/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:27,205 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/
+WARNING 2026-02-12 17:00:27,206 basehttp 18936 14768 "PATCH /api/accounts/admin/voters/1/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:00:37,903 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/
+WARNING 2026-02-12 17:00:37,903 basehttp 18936 14768 "PATCH /api/accounts/admin/voters/1/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:01:07,993 log 18936 14768 Unauthorized: /api/accounts/admin/voters/1/
+WARNING 2026-02-12 17:01:07,999 basehttp 18936 14768 "PATCH /api/accounts/admin/voters/1/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:04:33,142 log 20016 9316 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:04:33,142 basehttp 20016 9316 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:04:33,151 log 20016 2708 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:04:33,246 basehttp 20016 2708 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:08:53,012 log 8844 20476 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:08:53,013 basehttp 8844 20476 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:09:04,884 log 8844 20476 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:09:04,886 basehttp 8844 20476 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:10:58,133 log 6720 5872 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:10:58,138 basehttp 6720 5872 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:11:04,719 log 6720 5872 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:11:04,721 basehttp 6720 5872 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:11:10,932 log 6720 5872 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:11:10,933 basehttp 6720 5872 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:12:38,179 log 17348 15836 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:12:38,184 basehttp 17348 15836 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:13:22,526 log 17348 15836 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:13:22,530 basehttp 17348 15836 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:13:28,195 log 17348 15836 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:13:28,205 basehttp 17348 15836 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:13:28,217 log 17348 15836 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:13:28,263 basehttp 17348 15836 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:13:43,683 log 17348 15836 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:13:43,684 basehttp 17348 15836 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:13:49,636 log 17348 15836 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:13:49,673 basehttp 17348 15836 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:17:58,206 log 13632 20268 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:17:58,211 basehttp 13632 20268 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:21:02,680 log 1028 17524 Unauthorized: /api/accounts/log-login/
+WARNING 2026-02-12 17:21:02,843 basehttp 1028 17524 "POST /api/accounts/log-login/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:21:03,078 log 1028 3764 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:21:03,114 log 1028 17524 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:21:03,117 basehttp 1028 3764 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:21:03,124 basehttp 1028 17524 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:21:03,404 log 1028 8948 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:21:03,417 basehttp 1028 8948 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:21:03,448 log 1028 3764 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:21:03,453 log 1028 17524 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:21:03,456 basehttp 1028 3764 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:21:03,504 basehttp 1028 17524 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:21:03,517 log 1028 8948 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:21:03,542 basehttp 1028 8948 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:25:04,087 middleware 11900 18692 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:25:04,088 middleware 11900 11772 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:25:04,111 middleware 11900 2980 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:25:04,118 middleware 11900 14592 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:25:04,211 middleware 11900 18692 401 Unauthorized returned for /api/accounts/profile/
+WARNING 2026-02-12 17:25:04,211 middleware 11900 2980 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:25:04,211 middleware 11900 14592 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:25:04,214 middleware 11900 11772 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:25:04,215 log 11900 18692 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:25:04,217 log 11900 2980 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:25:04,217 log 11900 14592 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:25:04,217 log 11900 11772 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:25:04,217 basehttp 11900 18692 "GET /api/accounts/profile/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:25:04,221 basehttp 11900 2980 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:25:04,451 basehttp 11900 14592 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:25:04,521 basehttp 11900 11772 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:30:42,410 middleware 2416 6532 No Auth Header on request to /api/accounts/login/
+WARNING 2026-02-12 17:30:43,758 middleware 2416 6532 No Auth Header on request to /api/accounts/send-otp/
+WARNING 2026-02-12 17:30:53,880 middleware 2416 12360 No Auth Header on request to /api/accounts/verify-otp/
+WARNING 2026-02-12 17:30:54,054 middleware 2416 12360 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:30:54,076 middleware 2416 12360 401 Unauthorized returned for /api/accounts/log-login/
+WARNING 2026-02-12 17:30:54,158 middleware 2416 12360 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:30:54,163 log 2416 12360 Unauthorized: /api/accounts/log-login/
+WARNING 2026-02-12 17:30:54,176 basehttp 2416 12360 "POST /api/accounts/log-login/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:30:54,246 middleware 2416 12360 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:30:54,258 middleware 2416 12360 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:30:54,261 middleware 2416 12360 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:30:54,268 log 2416 12360 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:30:54,270 basehttp 2416 12360 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:30:54,266 middleware 2416 17744 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:30:54,288 middleware 2416 17744 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:30:54,391 middleware 2416 12360 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:30:54,397 middleware 2416 17744 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:30:54,475 middleware 2416 12360 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:30:54,492 middleware 2416 12360 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:30:54,479 middleware 2416 7672 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:30:54,478 log 2416 17744 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:30:54,494 log 2416 12360 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:30:54,497 basehttp 2416 17744 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:30:54,498 basehttp 2416 12360 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:30:54,500 middleware 2416 7672 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:30:54,510 middleware 2416 7672 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:30:54,509 middleware 2416 12360 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:30:54,512 log 2416 7672 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:30:54,519 basehttp 2416 7672 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:30:54,520 middleware 2416 12360 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:30:54,523 middleware 2416 12360 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:30:54,526 log 2416 12360 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:30:54,528 basehttp 2416 12360 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:30:54,556 middleware 2416 12360 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:30:54,567 middleware 2416 12360 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:30:54,572 middleware 2416 12360 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:30:54,573 log 2416 12360 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:30:54,575 basehttp 2416 12360 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:31:07,661 middleware 2416 12788 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:31:07,681 middleware 2416 2796 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:31:07,684 middleware 2416 12788 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:31:07,686 middleware 2416 12788 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:31:07,689 log 2416 12788 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:31:07,690 middleware 2416 2796 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:31:07,691 basehttp 2416 12788 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:31:07,706 middleware 2416 12788 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:31:07,727 middleware 2416 12788 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:31:07,694 middleware 2416 2796 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:31:07,741 middleware 2416 12788 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:31:07,877 log 2416 2796 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:31:08,010 log 2416 12788 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:31:08,273 basehttp 2416 2796 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:31:08,544 basehttp 2416 12788 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:31:08,703 middleware 2416 2796 Auth Header Found: Bearer eyJhbGciOiJIU...
+WARNING 2026-02-12 17:31:08,781 middleware 2416 2796 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:31:08,828 middleware 2416 2796 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:31:08,833 log 2416 2796 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:31:08,835 basehttp 2416 2796 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:38:39,020 middleware 20268 1384 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:38:39,766 middleware 20268 1384 Claims: {'token_type': 'access', 'exp': 1770907553, 'iat': 1770906653, 'jti': 'febfed9720bb4d7b8199d35ecd0fa0f3', 'user_id': 1}
+WARNING 2026-02-12 17:38:39,797 middleware 20268 1384 JWT Auth Failure: {'detail': ErrorDetail(string='Given token not valid for any token type', code='token_not_valid'), 'code': ErrorDetail(string='token_not_valid', code='token_not_valid'), 'messages': [{'token_class': ErrorDetail(string='AccessToken', code='token_not_valid'), 'token_type': ErrorDetail(string='access', code='token_not_valid'), 'message': ErrorDetail(string='Token is invalid or expired', code='token_not_valid')}]}
+WARNING 2026-02-12 17:38:39,801 middleware 20268 1384 401 Unauthorized returned for /api/accounts/profile/
+WARNING 2026-02-12 17:38:39,801 middleware 20268 1384 401 Response Body: {"detail":"Given token not valid for any token type","code":"token_not_valid","messages":[{"token_class":"AccessToken","token_type":"access","message":"Token is invalid or expired"}]}
+WARNING 2026-02-12 17:38:39,824 log 20268 1384 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:38:39,826 basehttp 20268 1384 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 17:38:39,966 middleware 20268 1384 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:38:40,081 middleware 20268 1384 Claims: {'token_type': 'access', 'exp': 1770907553, 'iat': 1770906653, 'jti': 'febfed9720bb4d7b8199d35ecd0fa0f3', 'user_id': 1}
+WARNING 2026-02-12 17:38:40,136 middleware 20268 1384 JWT Auth Failure: {'detail': ErrorDetail(string='Given token not valid for any token type', code='token_not_valid'), 'code': ErrorDetail(string='token_not_valid', code='token_not_valid'), 'messages': [{'token_class': ErrorDetail(string='AccessToken', code='token_not_valid'), 'token_type': ErrorDetail(string='access', code='token_not_valid'), 'message': ErrorDetail(string='Token is invalid or expired', code='token_not_valid')}]}
+WARNING 2026-02-12 17:38:40,172 middleware 20268 1384 401 Unauthorized returned for /api/accounts/profile/
+WARNING 2026-02-12 17:38:40,176 middleware 20268 1384 401 Response Body: {"detail":"Given token not valid for any token type","code":"token_not_valid","messages":[{"token_class":"AccessToken","token_type":"access","message":"Token is invalid or expired"}]}
+WARNING 2026-02-12 17:38:40,179 log 20268 1384 Unauthorized: /api/accounts/profile/
+WARNING 2026-02-12 17:38:40,181 basehttp 20268 1384 "GET /api/accounts/profile/ HTTP/1.1" 401 183
+WARNING 2026-02-12 17:38:49,098 middleware 20268 10556 No Auth Header on request to /api/accounts/login/
+WARNING 2026-02-12 17:38:50,624 middleware 20268 10556 No Auth Header on request to /api/accounts/send-otp/
+WARNING 2026-02-12 17:38:59,603 middleware 20268 10556 No Auth Header on request to /api/accounts/verify-otp/
+WARNING 2026-02-12 17:38:59,809 middleware 20268 10556 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:38:59,813 middleware 20268 10556 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:38:59,825 middleware 20268 10556 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:38:59,845 middleware 20268 10556 401 Unauthorized returned for /api/accounts/log-login/
+WARNING 2026-02-12 17:38:59,846 middleware 20268 10556 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:38:59,847 log 20268 10556 Unauthorized: /api/accounts/log-login/
+WARNING 2026-02-12 17:38:59,848 basehttp 20268 10556 "POST /api/accounts/log-login/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:00,435 middleware 20268 10556 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:00,507 middleware 20268 10556 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:00,543 middleware 20268 2596 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:00,546 middleware 20268 19904 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:00,546 middleware 20268 10556 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:00,546 middleware 20268 2596 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:00,550 middleware 20268 19904 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:00,557 middleware 20268 10556 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:00,565 middleware 20268 10556 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:00,571 middleware 20268 2596 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:00,572 middleware 20268 19904 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:00,573 log 20268 10556 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:00,590 basehttp 20268 10556 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:00,586 middleware 20268 19904 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:00,585 middleware 20268 2596 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:00,913 middleware 20268 19904 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:00,915 middleware 20268 1728 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:00,915 middleware 20268 2596 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:00,916 log 20268 19904 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:00,916 middleware 20268 1728 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:00,917 log 20268 2596 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:00,919 basehttp 20268 19904 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:00,981 middleware 20268 19904 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:00,982 middleware 20268 19904 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:00,929 middleware 20268 1728 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:00,962 basehttp 20268 2596 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:00,993 middleware 20268 19904 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:01,016 middleware 20268 1728 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:01,019 middleware 20268 2596 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:01,026 middleware 20268 19904 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:01,026 middleware 20268 1728 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:01,027 middleware 20268 2596 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:01,029 middleware 20268 19904 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:01,032 log 20268 1728 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:01,039 log 20268 19904 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:01,041 middleware 20268 2596 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:01,043 basehttp 20268 1728 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:01,049 basehttp 20268 19904 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:01,059 middleware 20268 2596 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:01,069 middleware 20268 2596 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:01,070 log 20268 2596 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:01,075 basehttp 20268 2596 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:04,880 middleware 20268 2596 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:04,881 middleware 20268 19904 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:04,894 middleware 20268 2596 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:04,896 middleware 20268 19904 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:04,902 middleware 20268 2596 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:04,906 middleware 20268 2596 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:04,908 middleware 20268 19904 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:04,911 middleware 20268 2596 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:04,917 middleware 20268 19904 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:04,920 log 20268 2596 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:04,921 middleware 20268 19904 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:04,925 basehttp 20268 2596 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:04,930 log 20268 19904 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:04,934 basehttp 20268 19904 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:04,944 middleware 20268 2596 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:04,949 middleware 20268 19904 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:04,951 middleware 20268 2596 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:04,952 middleware 20268 19904 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:04,961 middleware 20268 2596 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:04,974 middleware 20268 19904 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:04,981 middleware 20268 2596 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:05,039 middleware 20268 2596 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:05,045 log 20268 2596 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:05,036 middleware 20268 19904 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:05,047 basehttp 20268 2596 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:05,050 middleware 20268 19904 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:05,056 log 20268 19904 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:05,058 basehttp 20268 19904 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:15,407 middleware 20268 15984 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:15,409 middleware 20268 15984 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:15,411 middleware 20268 20416 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:15,423 middleware 20268 20416 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:15,418 middleware 20268 15984 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:15,439 middleware 20268 15984 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:15,440 middleware 20268 20416 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:15,442 middleware 20268 11812 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:15,442 middleware 20268 15984 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:15,446 middleware 20268 11812 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:15,447 middleware 20268 20416 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:15,451 log 20268 15984 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:15,458 middleware 20268 20416 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:15,464 log 20268 20416 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:15,466 basehttp 20268 20416 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:15,459 basehttp 20268 15984 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:15,463 middleware 20268 11812 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:15,488 middleware 20268 20416 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:15,542 middleware 20268 20416 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:15,512 middleware 20268 15984 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:15,553 middleware 20268 15984 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:15,551 middleware 20268 20416 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:15,496 middleware 20268 11812 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:15,570 middleware 20268 15984 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:15,575 middleware 20268 20416 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:15,575 middleware 20268 11812 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:15,592 log 20268 11812 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:15,595 basehttp 20268 11812 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:15,579 middleware 20268 15984 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:15,608 middleware 20268 15984 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:15,610 log 20268 15984 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:15,612 basehttp 20268 15984 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:15,579 middleware 20268 20416 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:15,630 middleware 20268 15984 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:15,633 log 20268 20416 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:15,634 middleware 20268 15984 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:15,636 basehttp 20268 20416 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:15,643 middleware 20268 15984 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:15,649 middleware 20268 15984 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:15,650 middleware 20268 15984 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:15,657 log 20268 15984 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:15,659 basehttp 20268 15984 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:21,352 middleware 20268 15984 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:21,354 middleware 20268 20416 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:21,356 middleware 20268 11812 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:21,380 middleware 20268 11812 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:21,369 middleware 20268 20416 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:21,358 middleware 20268 15984 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:21,387 middleware 20268 11812 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:21,395 middleware 20268 20416 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:21,396 middleware 20268 15984 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:21,399 middleware 20268 11812 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:21,404 middleware 20268 20416 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:21,412 middleware 20268 15984 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:21,412 middleware 20268 11812 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:21,412 middleware 20268 20416 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:21,412 middleware 20268 15984 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:21,414 log 20268 11812 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:21,414 log 20268 20416 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:21,416 log 20268 15984 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:21,416 basehttp 20268 11812 "GET /api/candidates/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:21,416 basehttp 20268 20416 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:21,418 basehttp 20268 15984 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:21,423 middleware 20268 11812 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:21,425 middleware 20268 20416 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:21,433 middleware 20268 15984 Auth Header Found: Bearer eyJhbGciOiJIUzI1NiIsInR...
+WARNING 2026-02-12 17:39:21,450 middleware 20268 11812 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:21,513 middleware 20268 20416 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:21,563 middleware 20268 20416 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:21,546 middleware 20268 11812 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:21,524 middleware 20268 15984 Claims: {'token_type': 'access', 'exp': 1770993539, 'iat': 1770907139, 'jti': '419e449de9f0465381120ef999fab3fd', 'user_id': 1}
+WARNING 2026-02-12 17:39:21,575 middleware 20268 20416 401 Unauthorized returned for /api/elections/
+WARNING 2026-02-12 17:39:21,614 middleware 20268 20416 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:21,606 middleware 20268 15984 JWT Auth Failure: {'detail': ErrorDetail(string='User is inactive', code='authentication_failed'), 'code': ErrorDetail(string='user_inactive', code='authentication_failed')}
+WARNING 2026-02-12 17:39:21,589 middleware 20268 11812 401 Unauthorized returned for /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:21,715 log 20268 20416 Unauthorized: /api/elections/
+WARNING 2026-02-12 17:39:21,731 middleware 20268 15984 401 Unauthorized returned for /api/candidates/
+WARNING 2026-02-12 17:39:21,764 middleware 20268 15984 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:21,755 basehttp 20268 20416 "GET /api/elections/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:21,754 middleware 20268 11812 401 Response Body: {"detail":"User is inactive","code":"user_inactive"}
+WARNING 2026-02-12 17:39:21,766 log 20268 15984 Unauthorized: /api/candidates/
+WARNING 2026-02-12 17:39:21,777 log 20268 11812 Unauthorized: /api/accounts/admin/voters/
+WARNING 2026-02-12 17:39:21,781 basehttp 20268 11812 "GET /api/accounts/admin/voters/ HTTP/1.1" 401 52
+WARNING 2026-02-12 17:39:21,778 basehttp 20268 15984 "GET /api/candidates/ HTTP/1.1" 401 52

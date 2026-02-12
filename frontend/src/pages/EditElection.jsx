@@ -24,11 +24,11 @@ import {
 } from '@mui/material';
 import { useNavigate, useParams, Link } from 'react-router-dom';
 import api from '../utils/api';
-import { 
-    Save, 
-    ArrowLeft, 
-    Calendar, 
-    FileEdit, 
+import {
+    Save,
+    ArrowLeft,
+    Calendar,
+    FileEdit,
     Shield,
     AlertCircle,
     CheckCircle,
@@ -108,9 +108,10 @@ const EditElection = () => {
         if (formData.start_time && formData.end_time && endDate <= startDate) {
             errors.end_time = 'End time must be after start time';
         }
-        if (formData.start_time && startDate <= now && formData.status !== 'ACTIVE') {
-            errors.start_time = 'Start time must be in the future for upcoming elections';
-        }
+        // Relaxed validation for testing purposes as per user request
+        // if (formData.start_time && startDate <= now && formData.status !== 'ACTIVE') {
+        //     errors.start_time = 'Start time must be in the future for upcoming elections';
+        // }
 
         return errors;
     };
@@ -118,7 +119,7 @@ const EditElection = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         const errors = validateForm();
-        
+
         if (Object.keys(errors).length > 0) {
             setValidationErrors(errors);
             return;
@@ -171,21 +172,21 @@ const EditElection = () => {
 
     if (loading) {
         return (
-            <Box sx={{ 
-                display: 'flex', 
-                justifyContent: 'center', 
+            <Box sx={{
+                display: 'flex',
+                justifyContent: 'center',
                 alignItems: 'center',
                 minHeight: '80vh',
                 flexDirection: 'column',
                 gap: 2
             }}>
-                <CircularProgress 
-                    size={60} 
+                <CircularProgress
+                    size={60}
                     thickness={4}
-                    sx={{ 
+                    sx={{
                         color: 'primary.main',
                         animationDuration: '1s'
-                    }} 
+                    }}
                 />
                 <Typography variant="h6" color="text.secondary">
                     Loading Election Details...
@@ -202,27 +203,27 @@ const EditElection = () => {
                 animate={{ opacity: 1, y: 0 }}
             >
                 <Breadcrumbs sx={{ mb: 4 }}>
-                    <MuiLink 
-                        component={Link} 
-                        to="/admin" 
+                    <MuiLink
+                        component={Link}
+                        to="/admin"
                         color="inherit"
-                        sx={{ 
+                        sx={{
                             display: 'flex',
                             alignItems: 'center',
                             gap: 0.5,
                             textDecoration: 'none',
-                            '&:hover': { 
+                            '&:hover': {
                                 color: 'primary.main',
-                                textDecoration: 'underline' 
+                                textDecoration: 'underline'
                             }
                         }}
                     >
                         <ArrowLeft size={16} />
                         Admin Dashboard
                     </MuiLink>
-                    <Typography 
-                        color="text.primary" 
-                        sx={{ 
+                    <Typography
+                        color="text.primary"
+                        sx={{
                             fontWeight: 600,
                             color: 'text.secondary'
                         }}
@@ -238,9 +239,9 @@ const EditElection = () => {
                 initial="hidden"
                 animate="visible"
             >
-                <Paper sx={{ 
-                    p: { xs: 3, md: 6 }, 
-                    borderRadius: 4, 
+                <Paper sx={{
+                    p: { xs: 3, md: 6 },
+                    borderRadius: 4,
                     overflow: 'hidden',
                     boxShadow: theme.shadows[3],
                     border: `1px solid ${alpha(theme.palette.divider, 0.1)}`,
@@ -248,11 +249,11 @@ const EditElection = () => {
                 }}>
                     {/* Header */}
                     <Box sx={{ mb: 6 }}>
-                        <Box sx={{ 
-                            display: 'flex', 
-                            alignItems: 'center', 
-                            gap: 2, 
-                            mb: 2 
+                        <Box sx={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            gap: 2,
+                            mb: 2
                         }}>
                             <Box sx={{
                                 display: 'flex',
@@ -272,17 +273,17 @@ const EditElection = () => {
                                     color="primary"
                                     variant="filled"
                                     size="small"
-                                    sx={{ 
+                                    sx={{
                                         mb: 1,
                                         fontWeight: 'bold',
                                         fontSize: '0.75rem',
                                         letterSpacing: '0.5px'
                                     }}
                                 />
-                                <Typography 
-                                    variant="h3" 
+                                <Typography
+                                    variant="h3"
                                     fontWeight="900"
-                                    sx={{ 
+                                    sx={{
                                         fontSize: { xs: '1.75rem', md: '2.5rem' },
                                         background: `linear-gradient(135deg, ${theme.palette.primary.dark} 0%, ${theme.palette.primary.main} 100%)`,
                                         WebkitBackgroundClip: 'text',
@@ -294,7 +295,7 @@ const EditElection = () => {
                                 </Typography>
                             </Box>
                         </Box>
-                        
+
                         <Typography variant="body1" color="text.secondary" sx={{ maxWidth: 600 }}>
                             Update the election information below. All changes will be recorded in the audit log.
                         </Typography>
@@ -303,10 +304,10 @@ const EditElection = () => {
                     {/* Alerts */}
                     <Box sx={{ mb: 4 }}>
                         <Fade in={success}>
-                            <Alert 
-                                severity="success" 
+                            <Alert
+                                severity="success"
                                 icon={<CheckCircle />}
-                                sx={{ 
+                                sx={{
                                     mb: 2,
                                     borderRadius: 2,
                                     boxShadow: theme.shadows[1]
@@ -315,12 +316,12 @@ const EditElection = () => {
                                 Election updated successfully! Redirecting to admin dashboard...
                             </Alert>
                         </Fade>
-                        
+
                         {error && (
-                            <Alert 
-                                severity="error" 
+                            <Alert
+                                severity="error"
                                 icon={<AlertCircle />}
-                                sx={{ 
+                                sx={{
                                     mb: 2,
                                     borderRadius: 2,
                                     boxShadow: theme.shadows[1]
@@ -337,24 +338,24 @@ const EditElection = () => {
                             {/* Basic Information */}
                             <Grid item xs={12}>
                                 <motion.div variants={itemVariants}>
-                                    <Paper sx={{ 
-                                        p: 4, 
+                                    <Paper sx={{
+                                        p: 4,
                                         borderRadius: 3,
                                         backgroundColor: alpha(theme.palette.primary.main, 0.02),
                                         border: `1px solid ${alpha(theme.palette.primary.main, 0.1)}`
                                     }}>
-                                        <Box sx={{ 
-                                            display: 'flex', 
-                                            alignItems: 'center', 
+                                        <Box sx={{
+                                            display: 'flex',
+                                            alignItems: 'center',
                                             gap: 2,
-                                            mb: 3 
+                                            mb: 3
                                         }}>
                                             <FileEdit size={20} color={theme.palette.primary.main} />
                                             <Typography variant="h5" fontWeight="700">
                                                 Basic Information
                                             </Typography>
                                         </Box>
-                                        
+
                                         <Grid container spacing={3}>
                                             <Grid item xs={12}>
                                                 <TextField
@@ -375,7 +376,7 @@ const EditElection = () => {
                                                     }}
                                                 />
                                             </Grid>
-                                            
+
                                             <Grid item xs={12} sm={6}>
                                                 <TextField
                                                     fullWidth
@@ -398,9 +399,9 @@ const EditElection = () => {
                                                     {electionTypes.map((type) => (
                                                         <MenuItem key={type.value} value={type.value}>
                                                             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                                                                <Chip 
-                                                                    label={type.label} 
-                                                                    size="small" 
+                                                                <Chip
+                                                                    label={type.label}
+                                                                    size="small"
                                                                     color={type.color}
                                                                     variant="outlined"
                                                                 />
@@ -409,7 +410,7 @@ const EditElection = () => {
                                                     ))}
                                                 </TextField>
                                             </Grid>
-                                            
+
                                             <Grid item xs={12} sm={6}>
                                                 <TextField
                                                     fullWidth
@@ -427,7 +428,7 @@ const EditElection = () => {
                                                     }}
                                                 />
                                             </Grid>
-                                            
+
                                             <Grid item xs={12}>
                                                 <TextField
                                                     fullWidth
@@ -457,24 +458,24 @@ const EditElection = () => {
                             {/* Schedule */}
                             <Grid item xs={12}>
                                 <motion.div variants={itemVariants}>
-                                    <Paper sx={{ 
-                                        p: 4, 
+                                    <Paper sx={{
+                                        p: 4,
                                         borderRadius: 3,
                                         backgroundColor: alpha(theme.palette.info.main, 0.02),
                                         border: `1px solid ${alpha(theme.palette.info.main, 0.1)}`
                                     }}>
-                                        <Box sx={{ 
-                                            display: 'flex', 
-                                            alignItems: 'center', 
+                                        <Box sx={{
+                                            display: 'flex',
+                                            alignItems: 'center',
                                             gap: 2,
-                                            mb: 3 
+                                            mb: 3
                                         }}>
                                             <Clock size={20} color={theme.palette.info.main} />
                                             <Typography variant="h5" fontWeight="700">
                                                 Schedule & Timing
                                             </Typography>
                                         </Box>
-                                        
+
                                         <Grid container spacing={3}>
                                             <Grid item xs={12} sm={6}>
                                                 <TextField
@@ -497,18 +498,18 @@ const EditElection = () => {
                                                     }}
                                                     InputProps={{
                                                         startAdornment: (
-                                                            <Calendar 
-                                                                size={20} 
-                                                                style={{ 
+                                                            <Calendar
+                                                                size={20}
+                                                                style={{
                                                                     marginRight: 8,
                                                                     color: theme.palette.text.secondary
-                                                                }} 
+                                                                }}
                                                             />
                                                         )
                                                     }}
                                                 />
                                             </Grid>
-                                            
+
                                             <Grid item xs={12} sm={6}>
                                                 <TextField
                                                     fullWidth
@@ -530,18 +531,18 @@ const EditElection = () => {
                                                     }}
                                                     InputProps={{
                                                         startAdornment: (
-                                                            <Calendar 
-                                                                size={20} 
-                                                                style={{ 
+                                                            <Calendar
+                                                                size={20}
+                                                                style={{
                                                                     marginRight: 8,
                                                                     color: theme.palette.text.secondary
-                                                                }} 
+                                                                }}
                                                             />
                                                         )
                                                     }}
                                                 />
                                             </Grid>
-                                            
+
                                             <Grid item xs={12}>
                                                 <TextField
                                                     fullWidth
@@ -559,12 +560,12 @@ const EditElection = () => {
                                                     }}
                                                     InputProps={{
                                                         startAdornment: (
-                                                            <Users 
-                                                                size={20} 
-                                                                style={{ 
+                                                            <Users
+                                                                size={20}
+                                                                style={{
                                                                     marginRight: 8,
                                                                     color: theme.palette.text.secondary
-                                                                }} 
+                                                                }}
                                                             />
                                                         )
                                                     }}
@@ -578,24 +579,24 @@ const EditElection = () => {
                             {/* Status */}
                             <Grid item xs={12}>
                                 <motion.div variants={itemVariants}>
-                                    <Paper sx={{ 
-                                        p: 4, 
+                                    <Paper sx={{
+                                        p: 4,
                                         borderRadius: 3,
                                         backgroundColor: alpha(theme.palette.warning.main, 0.02),
                                         border: `1px solid ${alpha(theme.palette.warning.main, 0.1)}`
                                     }}>
-                                        <Box sx={{ 
-                                            display: 'flex', 
-                                            alignItems: 'center', 
+                                        <Box sx={{
+                                            display: 'flex',
+                                            alignItems: 'center',
                                             gap: 2,
-                                            mb: 3 
+                                            mb: 3
                                         }}>
                                             <Shield size={20} color={theme.palette.warning.main} />
                                             <Typography variant="h5" fontWeight="700">
                                                 Election Status
                                             </Typography>
                                         </Box>
-                                        
+
                                         <Grid container spacing={3}>
                                             <Grid item xs={12} sm={6}>
                                                 <TextField
@@ -630,10 +631,10 @@ const EditElection = () => {
                                                     </MenuItem>
                                                 </TextField>
                                             </Grid>
-                                            
+
                                             <Grid item xs={12} sm={6}>
-                                                <Paper sx={{ 
-                                                    p: 3, 
+                                                <Paper sx={{
+                                                    p: 3,
                                                     borderRadius: 2,
                                                     backgroundColor: alpha(theme.palette.primary.main, 0.05),
                                                     border: `1px solid ${alpha(theme.palette.primary.main, 0.2)}`
@@ -653,12 +654,12 @@ const EditElection = () => {
                         </Grid>
 
                         {/* Action Buttons */}
-                        <Box sx={{ 
-                            mt: 8, 
+                        <Box sx={{
+                            mt: 8,
                             pt: 4,
                             borderTop: `1px solid ${alpha(theme.palette.divider, 0.1)}`,
-                            display: 'flex', 
-                            justifyContent: 'space-between', 
+                            display: 'flex',
+                            justifyContent: 'space-between',
                             gap: 2,
                             flexWrap: 'wrap'
                         }}>
@@ -666,7 +667,7 @@ const EditElection = () => {
                                 variant="outlined"
                                 onClick={() => navigate(-1)}
                                 size="large"
-                                sx={{ 
+                                sx={{
                                     borderRadius: 2,
                                     px: 6,
                                     py: 1.5,
@@ -675,7 +676,7 @@ const EditElection = () => {
                             >
                                 Cancel
                             </Button>
-                            
+
                             <Box sx={{ display: 'flex', gap: 2 }}>
                                 <Button
                                     type="button"
@@ -692,7 +693,7 @@ const EditElection = () => {
                                         status: ''
                                     })}
                                     size="large"
-                                    sx={{ 
+                                    sx={{
                                         borderRadius: 2,
                                         px: 4,
                                         py: 1.5,
@@ -701,14 +702,14 @@ const EditElection = () => {
                                 >
                                     Reset Form
                                 </Button>
-                                
+
                                 <Button
                                     type="submit"
                                     variant="contained"
                                     size="large"
                                     disabled={saving}
                                     startIcon={saving ? <CircularProgress size={20} /> : <Save size={20} />}
-                                    sx={{ 
+                                    sx={{
                                         borderRadius: 2,
                                         px: 8,
                                         py: 1.5,
@@ -732,7 +733,7 @@ const EditElection = () => {
                     </form>
 
                     {/* Footer Note */}
-                    <Box sx={{ 
+                    <Box sx={{
                         mt: 4,
                         pt: 3,
                         borderTop: `1px solid ${alpha(theme.palette.divider, 0.1)}`,

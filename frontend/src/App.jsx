@@ -74,10 +74,18 @@ function App() {
   }, []);
 
   const checkUser = async () => {
+    const token = localStorage.getItem('token');
+    if (!token) {
+      setLoading(false);
+      return;
+    }
+
     try {
       const res = await api.get('accounts/profile/');
       setUser(res.data);
     } catch (err) {
+      console.error("Authentication check failed:", err);
+      localStorage.removeItem('token');
       setUser(null);
     } finally {
       setLoading(false);

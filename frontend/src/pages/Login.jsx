@@ -127,24 +127,27 @@ const Login = ({ setUser }) => {
             if (res.data.success) {
                 if (res.data.token) {
                     localStorage.setItem('token', res.data.token);
+
+                    const userData = res.data.user;
+                    setUser(userData);
+
+                    await api.post('accounts/log-login/', {
+                        username: formData.username,
+                        ip_address: '127.0.0.1',
+                        user_agent: navigator.userAgent
+                    });
+
+                    setStep(4);
+                    setTimeout(() => {
+                        if (userData.is_staff) {
+                            navigate('/admin');
+                        } else {
+                            navigate('/dashboard');
+                        }
+                    }, 2000);
+                } else {
+                    setError('Verification successful but session token missing. Please try logging in again.');
                 }
-                const profileRes = await api.get('accounts/profile/');
-                setUser(profileRes.data);
-
-                await api.post('accounts/log-login/', {
-                    username: formData.username,
-                    ip_address: '127.0.0.1',
-                    user_agent: navigator.userAgent
-                });
-
-                setStep(4);
-                setTimeout(() => {
-                    if (profileRes.data.is_staff) {
-                        navigate('/admin');
-                    } else {
-                        navigate('/dashboard');
-                    }
-                }, 2000);
             }
         } catch (err) {
             setError(err.response?.data?.error || err.response?.data?.detail || 'Invalid OTP. Use 123456 for demo.');
@@ -273,7 +276,7 @@ const Login = ({ setUser }) => {
                 <div className="gradient gradient-2"></div>
                 <div className="gradient gradient-3"></div>
             </div>
-            
+
             <div className="particle-container">
                 {[...Array(8)].map((_, i) => (
                     <div key={i} className={`particle particle-${i + 1}`}></div>
@@ -290,7 +293,7 @@ const Login = ({ setUser }) => {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                 >
                     <div className="branding-content">
-                        <motion.div 
+                        <motion.div
                             className="brand-logo"
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -306,7 +309,7 @@ const Login = ({ setUser }) => {
                             </div>
                         </motion.div>
 
-                        <motion.div 
+                        <motion.div
                             className="brand-tagline"
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -316,7 +319,7 @@ const Login = ({ setUser }) => {
                             <p>Advanced voting platform ensuring integrity, transparency, and security for the Coastal region</p>
                         </motion.div>
 
-                        <motion.div 
+                        <motion.div
                             className="features-list"
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -351,7 +354,7 @@ const Login = ({ setUser }) => {
                             </div>
                         </motion.div>
 
-                        <motion.div 
+                        <motion.div
                             className="stats-banner"
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -380,7 +383,7 @@ const Login = ({ setUser }) => {
                             </div>
                         </motion.div>
 
-                        <motion.div 
+                        <motion.div
                             className="security-badge"
                             initial={{ opacity: 0, scale: 0.9 }}
                             animate={{ opacity: 1, scale: 1 }}
@@ -571,10 +574,10 @@ const Login = ({ setUser }) => {
                                             <span>All sessions are encrypted with TLS 1.3</span>
                                         </div>
                                         <p className="support-text">
-                                            Need assistance? 
-                                            <button 
-                                                type="button" 
-                                                onClick={() => setShowSupport(true)} 
+                                            Need assistance?
+                                            <button
+                                                type="button"
+                                                onClick={() => setShowSupport(true)}
                                                 className="support-link"
                                             >
                                                 Contact Security Support
@@ -638,7 +641,7 @@ const Login = ({ setUser }) => {
                                     </div>
 
                                     <div className="otp-inputs" role="group" aria-label="OTP" >
-                                        {[0,1,2,3,4,5].map((i) => (
+                                        {[0, 1, 2, 3, 4, 5].map((i) => (
                                             <input
                                                 key={i}
                                                 inputMode="numeric"
@@ -649,17 +652,17 @@ const Login = ({ setUser }) => {
                                                 onChange={(e) => {
                                                     const val = e.target.value.replace(/[^0-9]/g, '');
                                                     const otpArr = formData.otp.split ? formData.otp.split('') : Array(6).fill('');
-                                                    otpArr[i] = val ? val[val.length-1] : '';
-                                                    const newOtp = otpArr.join('').slice(0,6);
+                                                    otpArr[i] = val ? val[val.length - 1] : '';
+                                                    const newOtp = otpArr.join('').slice(0, 6);
                                                     setFormData({ ...formData, otp: newOtp });
                                                     if (val && i < 5) {
-                                                        const next = document.querySelector(`.otp-cell[data-idx="${i+1}"]`);
+                                                        const next = document.querySelector(`.otp-cell[data-idx="${i + 1}"]`);
                                                         next && next.focus();
                                                     }
                                                 }}
                                                 onKeyDown={(e) => {
                                                     if (e.key === 'Backspace' && !e.target.value && i > 0) {
-                                                        const prev = document.querySelector(`.otp-cell[data-idx="${i-1}"]`);
+                                                        const prev = document.querySelector(`.otp-cell[data-idx="${i - 1}"]`);
                                                         prev && prev.focus();
                                                     }
                                                 }}
@@ -667,11 +670,11 @@ const Login = ({ setUser }) => {
                                                     e.preventDefault();
                                                     const paste = (e.clipboardData || window.clipboardData).getData('text').trim().replace(/\D/g, '');
                                                     if (!paste) return;
-                                                    const padded = (paste + '000000').slice(0,6);
+                                                    const padded = (paste + '000000').slice(0, 6);
                                                     setFormData({ ...formData, otp: padded });
                                                     // fill inputs visually
                                                     setTimeout(() => {
-                                                        const last = Math.min(5, padded.length-1);
+                                                        const last = Math.min(5, padded.length - 1);
                                                         const el = document.querySelector(`.otp-cell[data-idx="${last}"]`);
                                                         el && el.focus();
                                                     }, 0);
@@ -682,8 +685,8 @@ const Login = ({ setUser }) => {
                                     </div>
 
                                     <div className="otp-actions">
-                                        <button type="button" className="btn btn-secondary" onClick={resendOTP} disabled={otpTimer>0}>
-                                            {otpTimer>0 ? `Resend in ${otpTimer}s` : 'Resend Code'}
+                                        <button type="button" className="btn btn-secondary" onClick={resendOTP} disabled={otpTimer > 0}>
+                                            {otpTimer > 0 ? `Resend in ${otpTimer}s` : 'Resend Code'}
                                         </button>
                                         <button type="submit" className="btn btn-primary" disabled={loading || formData.otp.length < 6}>
                                             Verify Code

@@ -1,5 +1,6 @@
 from rest_framework import serializers, generics, permissions, status
 from rest_framework.response import Response
+from rest_framework_simplejwt.authentication import JWTAuthentication
 from rest_framework.parsers import MultiPartParser, FormParser
 from django.shortcuts import get_object_or_404
 from .models import Candidate
@@ -51,6 +52,7 @@ class IsAdminOrReadOnly(permissions.BasePermission):
 
 
 class CandidateListCreateView(generics.ListCreateAPIView):
+    authentication_classes = (JWTAuthentication,)
     serializer_class = CandidateSerializer
     parser_classes = (MultiPartParser, FormParser)
     permission_classes = (IsAdminOrReadOnly,)
@@ -73,6 +75,7 @@ class CandidateListCreateView(generics.ListCreateAPIView):
 
 
 class CandidateDetailView(generics.RetrieveUpdateDestroyAPIView):
+    authentication_classes = (JWTAuthentication,)
     serializer_class = CandidateSerializer
     parser_classes = (MultiPartParser, FormParser)
     permission_classes = (IsAdminOrReadOnly,)

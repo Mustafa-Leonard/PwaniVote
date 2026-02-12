@@ -1,5 +1,6 @@
 from rest_framework import views, permissions
 from rest_framework.response import Response
+from rest_framework_simplejwt.authentication import JWTAuthentication
 from ballots.models import Vote
 from candidates.models import Candidate
 from elections.models import Election, Position
@@ -8,6 +9,7 @@ from django.utils import timezone
 
 class ResultsView(views.APIView):
     # We'll handle access control inside the view: public only after election closes.
+    authentication_classes = (JWTAuthentication,)
     permission_classes = (permissions.AllowAny,)
 
     def get(self, request, election_id):

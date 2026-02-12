@@ -45,18 +45,19 @@ class VoterProfile(models.Model):
     Detailed voter information.
     """
     user = models.OneToOneField(Account, on_delete=models.CASCADE, related_name='voter_profile')
-    voter_number = models.CharField(max_length=50, unique=True)
+    voter_number = models.CharField(max_length=50, unique=True, null=True, blank=True)
     
     # Administrative Geography (Requirement H)
-    county = models.ForeignKey(County, on_delete=models.PROTECT)
-    constituency = models.ForeignKey(Constituency, on_delete=models.PROTECT)
-    ward = models.ForeignKey(Ward, on_delete=models.PROTECT)
+    county = models.ForeignKey(County, on_delete=models.PROTECT, null=True, blank=True)
+    constituency = models.ForeignKey(Constituency, on_delete=models.PROTECT, null=True, blank=True)
+    ward = models.ForeignKey(Ward, on_delete=models.PROTECT, null=True, blank=True)
     
     # Voter-Polling Station binding (Requirement I)
-    polling_station = models.ForeignKey(PollingStation, on_delete=models.PROTECT)
+    polling_station = models.ForeignKey(PollingStation, on_delete=models.PROTECT, null=True, blank=True)
     
     # Verification Audit (Requirement L)
     is_verified = models.BooleanField(default=False)
+    is_verified_iebc = models.BooleanField(default=False)
     verified_at = models.DateTimeField(null=True, blank=True)
     verified_by = models.ForeignKey(
         Account, 

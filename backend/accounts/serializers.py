@@ -23,12 +23,23 @@ class AccountSerializer(serializers.ModelSerializer):
     voter_profile = VoterProfileSerializer(read_only=True)
     staff_profile = StaffProfileSerializer(read_only=True)
     
+    county = serializers.SerializerMethodField()
+
+    def get_county(self, obj):
+        if hasattr(obj, 'voter_profile') and obj.voter_profile and obj.voter_profile.county:
+            return obj.voter_profile.county.name
+        return None
+    is_verified_iebc = serializers.SerializerMethodField()
+    
+    def get_is_verified_iebc(self, obj):
+        return getattr(obj, 'voter_profile', None).is_verified_iebc if hasattr(obj, 'voter_profile') and obj.voter_profile else False
+    
     class Meta:
         model = Account
         fields = (
             'id', 'username', 'first_name', 'last_name', 'email', 
             'national_id', 'phone_number', 'is_active', 'is_staff', 
-            'voter_profile', 'staff_profile'
+            'voter_profile', 'staff_profile', 'county', 'is_verified_iebc'
         )
 
 # For backward compatibility / Login view

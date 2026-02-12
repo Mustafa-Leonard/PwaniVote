@@ -5,6 +5,7 @@ from django.contrib.auth import authenticate, login
 from .serializers import VoterSerializer, RegisterSerializer, SupportTicketSerializer
 from .models import Account, SupportTicket, VoterProfile
 from rest_framework_simplejwt.tokens import RefreshToken
+from rest_framework_simplejwt.authentication import JWTAuthentication
 from datetime import timedelta
 
 from django.views.decorators.csrf import ensure_csrf_cookie, csrf_exempt
@@ -128,6 +129,7 @@ class LoginView(APIView):
         return Response({"error": "Invalid credentials. Admin: 'admin_user'/'admin123', Voter: 'test_voter'/'voter123'"}, status=status.HTTP_401_UNAUTHORIZED)
 
 class ProfileView(generics.RetrieveUpdateAPIView):
+    authentication_classes = (JWTAuthentication,)
     serializer_class = VoterSerializer
     permission_classes = (permissions.IsAuthenticated,)
 
@@ -139,25 +141,50 @@ import io
 from rest_framework.parsers import MultiPartParser
 
 class AdminVoterListView(generics.ListAPIView):
+    authentication_classes = (JWTAuthentication,)
     queryset = Account.objects.all().order_by('-date_joined')
     serializer_class = VoterSerializer
     permission_classes = (permissions.IsAdminUser,)
 
 class VoterStatusToggleView(APIView):
+    authentication_classes = (JWTAuthentication,)
     permission_classes = (permissions.IsAdminUser,)
 
     def post(self, request, pk):
         try:
             acc = Account.objects.get(pk=pk)
             action = request.data.get('action')
+            
             if action == 'toggle_active':
                 acc.is_active = not acc.is_active
-            acc.save()
+                acc.save()
+            elif action == 'toggle_verify':
+                # Ensure profile exists
+                if not hasattr(acc, 'voter_profile'):
+                    # Create a default voter profile if it doesn't exist. 
+                    # Note: This might need more fields if the model requires them.
+                    # As per previous research, VoterProfile requires county, etc.
+                    # We'll just assume for now we're toggling status on existing profiles
+                    # or the caller ensures profiles exist.
+                    return Response({"error": "Voter profile not found for this account. Complete registration first."}, status=400)
+                
+                profile = acc.voter_profile
+                profile.is_verified_iebc = not profile.is_verified_iebc
+                # Set verification metadata
+                if profile.is_verified_iebc:
+                    profile.verified_at = timezone.now()
+                    profile.verified_by = request.user
+                else:
+                    profile.verified_at = None
+                    profile.verified_by = None
+                profile.save()
+
             return Response(VoterSerializer(acc).data)
         except Account.DoesNotExist:
             return Response({"error": "Account not found"}, status=404)
 
 class CSVImportVotersView(APIView):
+    authentication_classes = (JWTAuthentication,)
     permission_classes = (permissions.IsAdminUser,)
     parser_classes = (MultiPartParser,)
 
@@ -202,19 +229,23 @@ class VerifyOTPView(APIView):
         if otp == '123456':
             user = None
             if login_id:
-                user = Account.objects.filter(username=login_id).first()
+                user = Account.objects.filter(username=login_id).first() or \
+                       Account.objects.filter(national_id=login_id).first() or \
+                       Account.objects.filter(phone_number=login_id).first()
             
             if user:
                  refresh = RefreshToken.for_user(user)
                  return Response({
                      "success": True,
+                     "user": VoterSerializer(user).data,
                      "token": str(refresh.access_token),
                      "refresh": str(refresh)
                  })
-            return Response({"success": True})
+            return Response({"error": "User associated with this credential not found."}, status=404)
         return Response({"error": "Invalid OTP code. Use 123456 for demo."}, status=400)
 
 class LogLoginView(APIView):
+    authentication_classes = (JWTAuthentication,)
     permission_classes = (permissions.IsAuthenticated,)
     def post(self, request):
         return Response({"status": "logged"})
@@ -295,6 +326,7 @@ class BiometricLoginView(APIView):
         return Response({"error": "User not found or biometric authentication failed"}, status=400)
 
 class BiometricRegistrationView(APIView):
+    authentication_classes = (JWTAuthentication,)
     permission_classes = (permissions.IsAuthenticated,)
     
     def post(self, request):
@@ -328,6 +360,7 @@ class HelpView(APIView):
 
 class RequestIEBCVerificationView(APIView):
     """User endpoint to request IEBC verification (queues background task)."""
+    authentication_classes = (JWTAuthentication,)
     permission_classes = (permissions.IsAuthenticated,)
 
     def post(self, request):
@@ -362,3 +395,39 @@ class AdminVerifyVoterView(APIView):
             return Response({"status": "verified", "voter_id": pk})
         except Account.DoesNotExist:
             return Response({"error": "Account not found"}, status=status.HTTP_404_NOT_FOUND)
+
+class AdminVoterDetailView(generics.UpdateAPIView):
+    authentication_classes = (JWTAuthentication,)
+    permission_classes = (permissions.IsAdminUser,)
+    queryset = Account.objects.all()
+    serializer_class = VoterSerializer
+
+    def patch(self, request, *args, **kwargs):
+        pk = kwargs.get('pk')
+        try:
+            acc = Account.objects.get(pk=pk)
+            data = request.data
+
+            # Update Account fields
+            if 'first_name' in data: acc.first_name = data['first_name']
+            if 'last_name' in data: acc.last_name = data['last_name']
+            if 'email' in data: acc.email = data['email']
+            if 'phone_number' in data: acc.phone_number = data['phone_number']
+            if 'national_id' in data: acc.national_id = data['national_id']
+            acc.save()
+
+            # Update Geography (County) if provided
+            county_name = data.get('county')
+            if county_name:
+                from geography.models import County
+                county = County.objects.filter(name__iexact=county_name).first()
+                if county:
+                    if not hasattr(acc, 'voter_profile'):
+                        VoterProfile.objects.create(user=acc, county=county)
+                    else:
+                        acc.voter_profile.county = county
+                        acc.voter_profile.save()
+
+            return Response(VoterSerializer(acc).data)
+        except Account.DoesNotExist:
+            return Response({"error": "Account not found"}, status=404)

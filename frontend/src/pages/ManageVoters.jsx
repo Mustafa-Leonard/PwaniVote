@@ -16,15 +16,62 @@ import {
     InputAdornment,
     IconButton,
     Tooltip,
-    CircularProgress
+    CircularProgress,
+    Dialog,
+    DialogTitle,
+    DialogContent,
+    DialogActions,
+    Grid
 } from '@mui/material';
-import { Search, UserCheck, UserX, Shield, FileDown } from 'lucide-react';
+import { Search, UserCheck, UserX, Shield, FileDown, Edit, Save, X } from 'lucide-react';
 import api from '../utils/api';
 
 const ManageVoters = () => {
     const [voters, setVoters] = useState([]);
     const [loading, setLoading] = useState(true);
     const [searchTerm, setSearchTerm] = useState('');
+
+    // Edit Dialog State
+    const [openEdit, setOpenEdit] = useState(false);
+    const [currentVoter, setCurrentVoter] = useState(null);
+    const [editFormData, setEditFormData] = useState({
+        first_name: '',
+        last_name: '',
+        email: '',
+        phone_number: '',
+        national_id: '',
+        county: ''
+    });
+
+    const handleEditClick = (voter) => {
+        setCurrentVoter(voter);
+        setEditFormData({
+            first_name: voter.first_name || '',
+            last_name: voter.last_name || '',
+            email: voter.email || '',
+            phone_number: voter.phone_number || '',
+            national_id: voter.national_id || '',
+            county: voter.county || ''
+        });
+        setOpenEdit(true);
+    };
+
+    const handleEditClose = () => {
+        setOpenEdit(false);
+        setCurrentVoter(null);
+    };
+
+    const handleEditSave = async () => {
+        try {
+            await api.patch(`accounts/admin/voters/${currentVoter.id}/`, editFormData);
+            setOpenEdit(false);
+            fetchVoters();
+        } catch (err) {
+            console.error("Failed to update voter:", err);
+            alert("Failed to update voter. Please check inputs.");
+        }
+    };
+
 
     useEffect(() => {
         fetchVoters();
@@ -44,7 +91,7 @@ const ManageVoters = () => {
 
     const handleToggleStatus = async (id, action) => {
         try {
-            await api.post(`accounts/voters/${id}/toggle/`, { action });
+            await api.post(`accounts/admin/voters/${id}/toggle/`, { action });
             fetchVoters();
         } catch (err) {
             console.error(err);
@@ -52,8 +99,12 @@ const ManageVoters = () => {
     };
 
     const filteredVoters = voters.filter(voter =>
-        voter.username.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        voter.national_id.includes(searchTerm)
+        voter.username?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        voter.national_id?.includes(searchTerm) ||
+        voter.first_name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        voter.last_name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        voter.county?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        voter.phone_number?.includes(searchTerm)
     );
 
     const handleExportCSV = () => {
@@ -105,7 +156,7 @@ const ManageVoters = () => {
                 <Box sx={{ p: 3, bgcolor: '#f8f9fa', borderBottom: '1px solid #eee' }}>
                     <TextField
                         fullWidth
-                        placeholder="Search by name, National ID or phone..."
+                        placeholder="Search by name, National ID, County or phone..."
                         variant="outlined"
                         value={searchTerm}
                         onChange={(e) => setSearchTerm(e.target.value)}
@@ -165,6 +216,15 @@ const ManageVoters = () => {
                                     </TableCell>
                                     <TableCell align="right">
                                         <Box sx={{ display: 'flex', justifyContent: 'flex-end', gap: 1 }}>
+                                            <Tooltip title="Edit Voter">
+                                                <IconButton
+                                                    size="small"
+                                                    sx={{ color: '#ff9800', bgcolor: '#fff3e0' }}
+                                                    onClick={() => handleEditClick(voter)}
+                                                >
+                                                    <Edit size={18} />
+                                                </IconButton>
+                                            </Tooltip>
                                             {!voter.is_verified_iebc && (
                                                 <Tooltip title="Verify with IEBC">
                                                     <IconButton size="small" color="success" onClick={() => handleToggleStatus(voter.id, 'toggle_verify')}>
@@ -195,6 +255,74 @@ const ManageVoters = () => {
                     </Box>
                 )}
             </Paper>
+
+            {/* Edit Voter Dialog */}
+            <Dialog open={openEdit} onClose={handleEditClose} maxWidth="sm" fullWidth>
+                <DialogTitle sx={{ fontWeight: 'bold', borderBottom: '1px solid #eee' }}>
+                    Edit Voter Details
+                </DialogTitle>
+                <DialogContent sx={{ pt: 3 }}>
+                    <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', gap: 2 }}>
+                        <Grid container spacing={2}>
+                            <Grid item xs={6}>
+                                <TextField
+                                    fullWidth
+                                    label="First Name"
+                                    value={editFormData.first_name}
+                                    onChange={(e) => setEditFormData({ ...editFormData, first_name: e.target.value })}
+                                />
+                            </Grid>
+                            <Grid item xs={6}>
+                                <TextField
+                                    fullWidth
+                                    label="Last Name"
+                                    value={editFormData.last_name}
+                                    onChange={(e) => setEditFormData({ ...editFormData, last_name: e.target.value })}
+                                />
+                            </Grid>
+                            <Grid item xs={12}>
+                                <TextField
+                                    fullWidth
+                                    label="National ID"
+                                    value={editFormData.national_id}
+                                    onChange={(e) => setEditFormData({ ...editFormData, national_id: e.target.value })}
+                                />
+                            </Grid>
+                            <Grid item xs={12}>
+                                <TextField
+                                    fullWidth
+                                    label="Phone Number"
+                                    value={editFormData.phone_number}
+                                    onChange={(e) => setEditFormData({ ...editFormData, phone_number: e.target.value })}
+                                />
+                            </Grid>
+                            <Grid item xs={12}>
+                                <TextField
+                                    fullWidth
+                                    label="Email"
+                                    value={editFormData.email}
+                                    onChange={(e) => setEditFormData({ ...editFormData, email: e.target.value })}
+                                />
+                            </Grid>
+                            <Grid item xs={12}>
+                                <TextField
+                                    fullWidth
+                                    label="County"
+                                    value={editFormData.county}
+                                    onChange={(e) => setEditFormData({ ...editFormData, county: e.target.value })}
+                                    helperText="Enter county name exactly as it appears in records"
+                                />
+                            </Grid>
+                        </Grid>
+                    </Box>
+                </DialogContent>
+                <DialogActions sx={{ p: 2, borderTop: '1px solid #eee' }}>
+                    <Button onClick={handleEditClose} color="inherit">Cancel</Button>
+                    <Button onClick={handleEditSave} variant="contained" color="primary" startIcon={<Save size={18} />}>
+                        Save Changes
+                    </Button>
+                </DialogActions>
+            </Dialog>
         </Container>
     );
 };
